@@ -32,16 +32,22 @@ The dense reward weights are:
 | **Run 1: Baseline** | Original three-bug task | 0 / 0.00 | 1 / 1.00 | 1 / 1.00 | 0.667 | 0.667 | -0.667, +0.333, +0.333 | -0.667, +0.333, +0.333 |
 | **Run 2: Ablation** | Added an explicit rule to keep the later CSV row when duplicate records represent the exact same instant | 1 / 1.00 | 1 / 1.00 | 1 / 1.00 | 1.000 | 1.000 | 0.000, 0.000, 0.000 | 0.000, 0.000, 0.000 |
 
-**Advantage calculation**
+**Advantage Formula**
 
-The formula used for each trial is:
+For each trial:
 
-\(A_i = R_i - \bar{R}\)
+**Advantage = Trial Reward − Group Mean Reward**
 
-- Run 1 mean reward: \((0+1+1)/3=0.667\)
-- Run 1 advantages: \(-0.667,\ +0.333,\ +0.333\)
-- Run 2 mean reward: \((1+1+1)/3=1.000\)
-- Run 2 advantages: \(0,\ 0,\ 0\)
+Where:
+- Trial Reward is the score obtained by an individual trial.
+- Group Mean Reward is the average score of all three trials in that run.
+
+**Calculations**
+
+- Run 1 mean reward: (0 + 1 + 1) / 3 = 0.667
+- Run 1 advantages: (-0.667, +0.333, +0.333)
+- Run 2 mean reward: (1 + 1 + 1) / 3 = 1.000
+- Run 2 advantages: (0.000, 0.000, 0.000)
 
 **Observation:** Run 1 produced a mixture of successful and unsuccessful trials, giving the group a non-zero learning signal. Run 2 achieved 3/3 successful trials, but all three advantages became zero because every trial received the same reward.
 

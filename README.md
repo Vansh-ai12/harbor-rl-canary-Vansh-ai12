@@ -2,8 +2,8 @@
 
 ## 1. Loom Walkthrough Video
 
-- **Video URL:** [Watch 5-Minute Walkthrough](ADD_LOOM_URL_HERE)
-- Make sure link sharing is set to "Anyone with the link can view".
+- **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/1509cc609d974e13b9032797ac2f97bb)
+- Make sure link sharing is set to "Anyone with the link can view"https://www.loom.com/share/1509cc609d974e13b9032797ac2f97bb.
 
 ## 2. Task & Calibration Summary
 

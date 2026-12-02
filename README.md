@@ -36,9 +36,7 @@ The dense reward weights are:
 
 The formula used for each trial is:
 
-\[
-A_i=R_i-\bar R
-\]
+\(A_i = R_i - \bar{R}\)
 
 - Run 1 mean reward: \((0+1+1)/3=0.667\)
 - Run 1 advantages: \(-0.667,\ +0.333,\ +0.333\)
